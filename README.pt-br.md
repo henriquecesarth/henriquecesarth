@@ -1,27 +1,33 @@
 # Olá 👋! Meu nome é Henrique Teixeira
+
 [English Version](README.md)
 
-<p>Sou um <strong>Desenvolvedor Full Stack C#/.NET</strong> com mais de 2 anos de experiência na criação de soluções robustas e escaláveis.</p>
+<p><strong>Desenvolvedor .NET Back-end / Full Stack</strong> em Fortaleza, com mais de 2 anos de experiência profissional em fintech (cobrança e processamento de boletos) e ERP, usando <strong>C#, .NET e SQL Server</strong>.</p>
 
-<p>Minha paixão está no back-end, onde tenho expertise em <strong>.NET (Core e Framework)</strong>, arquitetura de microsserviços e mensageria com <strong>RabbitMQ</strong>.</p>
-  
-<p>Tenho um conhecimento sólido em bancos de dados, trabalhando com <strong>SQL Server</strong> para modelagem e otimização, além de <strong>MongoDB</strong> para dados não-relacionais e <strong>Redis</strong> para caching.</p>
+<p>Hoje desenvolvo produtos próprios com React/TypeScript, Node.js, Firebase e Supabase, com testes automatizados e agentes de IA no fluxo de trabalho. Estou aberto a vagas de back-end e full stack, presenciais em Fortaleza ou remotas.</p>
 
-<p>No front-end, trabalho com <strong>ReactJS</strong>, garantindo a construção de interfaces eficientes e intuitivas.</p>
+---
 
-<p>Sou um defensor de <strong>Clean Code</strong>, princípios <strong>SOLID</strong> e metodologias ágeis como <strong>Scrum</strong>, pois acredito que código limpo e processos eficientes são a chave para o sucesso de qualquer projeto.</p>
+<h3>Projetos em destaque</h3>
 
-<p>Estou sempre em busca de novos desafios e oportunidades para aprender e crescer.</p>
+| Projeto | O que é | Tecnologias |
+| --- | --- | --- |
+| [LouvAIO](https://github.com/henriquecesarth/praise-app) | SaaS/PWA para gestão de ministérios de louvor, com assinaturas recorrentes (em testes) | React, TypeScript, Node.js, Firebase, Asaas, Playwright |
+| [MeuERP](https://github.com/henriquecesarth/meu-erp) | Controle de estoque com trilha de auditoria ([demo online](https://meu-erp-production-ec3a.up.railway.app)) | .NET 8, ASP.NET Core MVC, EF Core, Docker |
+| [GeekShopping](https://github.com/henriquecesarth/geekshopping-ms-dotnet6) | E-commerce em microsserviços com API gateway e mensageria | .NET 6, RabbitMQ, Ocelot, IdentityServer, MySQL |
+| [TDAH Finance](https://github.com/henriquecesarth/tdah-finance) | PWA financeiro offline-first para pessoas com TDAH, com registro por voz | React, TypeScript, Supabase, Groq |
+| [Payment Webhook API](https://github.com/henriquecesarth/payment-integration-webhook-api) | Recebimento de webhooks com gravação idempotente e tarefas em segundo plano | Python, FastAPI, SQLAlchemy |
+| [AIO Música](http://aio-musica.vercel.app/) | Site de uma escola de música (cliente real) | Web |
 
 ---
 
 <h3>Tecnologias e Habilidades:</h3>
 
 <p>
-  <strong>Back-end:</strong> C#, .NET Core, .NET Framework, ASP.NET, Javascript</br>
-  <strong>Front-end:</strong> ReactJS, AngularJS, JavaScript, Typescript</br>
-  <strong>Banco de Dados:</strong> SQL Server, MongoDB, Redis</br>
-  <strong>Ferramentas e Práticas:</strong> Git, Docker, RabbitMQ, Clean Code, SOLID, Scrum
+  <strong>Back-end:</strong> C#, .NET / .NET Core, ASP.NET Core, APIs REST, Node.js, Express, Python (FastAPI)</br>
+  <strong>Dados e Mensageria:</strong> SQL Server, PostgreSQL/Supabase, MySQL, MongoDB, Firestore, EF Core, RabbitMQ, Redis</br>
+  <strong>Front-end:</strong> React, TypeScript, JavaScript, AngularJS, Tailwind CSS</br>
+  <strong>Ferramentas e Práticas:</strong> Git, Docker, Azure DevOps, Vitest, Playwright, Clean Code, SOLID, Scrum, desenvolvimento com IA
 </p>
 
 ---
@@ -54,7 +60,7 @@
 ---
 
 <div align="center">
-  <a href="mailto:henriquecesarth22@gmail.com">
+  <a href="mailto:teix.code@gmail.com">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Gmail" />
   </a>
   <a href="https://www.linkedin.com/in/henrique-teixeira24/">

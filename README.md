@@ -2,27 +2,32 @@
 
 [Portuguese Version](README.pt-br.md)
 
-<p>I'm a <strong>Full Stack C#/.NET Developer</strong> with over 2 years of experience building robust and scalable solutions.</p>
+<p><strong>.NET Back-end / Full Stack Developer</strong> based in Fortaleza, Brazil, with 2+ years of professional experience in fintech (billing and bank-slip processing) and ERP systems, using <strong>C#, .NET and SQL Server</strong>.</p>
 
-<p>My passion lies in the back-end, where I have expertise in <strong>.NET (Core and Framework)</strong>, microservices architecture, and messaging with <strong>RabbitMQ</strong>.</p>
-  
-<p>I have a solid knowledge of databases, working with <strong>SQL Server</strong> for modeling and optimization, as well as <strong>MongoDB</strong> for non-relational data and <strong>Redis</strong> for caching.</p>
+<p>These days I build my own products with React/TypeScript, Node.js, Firebase and Supabase, with automated tests and AI agents in my workflow. I'm open to back-end and full stack roles, on-site in Fortaleza or remote.</p>
 
-<p>On the front-end, I work with <strong>ReactJS</strong>, ensuring the creation of efficient and intuitive interfaces.</p>
+---
 
-<p>I am a proponent of <strong>Clean Code</strong>, **SOLID** principles, and agile methodologies like **Scrum**, as I believe that clean code and efficient processes are key to the success of any project.</p>
+<h3>Featured projects</h3>
 
-<p>I am always looking for new challenges and opportunities to learn and grow.</p>
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [LouvAIO](https://github.com/henriquecesarth/praise-app) | SaaS/PWA for worship ministry management, with recurring subscriptions (in testing) | React, TypeScript, Node.js, Firebase, Asaas, Playwright |
+| [MeuERP](https://github.com/henriquecesarth/meu-erp) | Inventory management with an audit trail ([live demo](https://meu-erp-production-ec3a.up.railway.app)) | .NET 8, ASP.NET Core MVC, EF Core, Docker |
+| [GeekShopping](https://github.com/henriquecesarth/geekshopping-ms-dotnet6) | E-commerce built as microservices with an API gateway and messaging | .NET 6, RabbitMQ, Ocelot, IdentityServer, MySQL |
+| [TDAH Finance](https://github.com/henriquecesarth/tdah-finance) | Offline-first finance PWA for people with ADHD, with voice input | React, TypeScript, Supabase, Groq |
+| [Payment Webhook API](https://github.com/henriquecesarth/payment-integration-webhook-api) | Webhook receiver with idempotent upserts and background jobs | Python, FastAPI, SQLAlchemy |
+| [AIO Música](http://aio-musica.vercel.app/) | Website for a music school (real client) | Web |
 
 ---
 
 <h3>Technologies & Skills:</h3>
 
 <p>
-  <strong>Back-end:</strong> C#, .NET Core, .NET Framework, ASP.NET, Javascript</br>
-  <strong>Front-end:</strong> ReactJS, AngularJS, JavaScript, Typescript</br>
-  <strong>Databases:</strong> SQL Server, MongoDB, Redis</br>
-  <strong>Tools & Practices:</strong> Git, Docker, RabbitMQ, Clean Code, SOLID, Scrum
+  <strong>Back-end:</strong> C#, .NET / .NET Core, ASP.NET Core, REST APIs, Node.js, Express, Python (FastAPI)</br>
+  <strong>Data & Messaging:</strong> SQL Server, PostgreSQL/Supabase, MySQL, MongoDB, Firestore, EF Core, RabbitMQ, Redis</br>
+  <strong>Front-end:</strong> React, TypeScript, JavaScript, AngularJS, Tailwind CSS</br>
+  <strong>Tools & Practices:</strong> Git, Docker, Azure DevOps, Vitest, Playwright, Clean Code, SOLID, Scrum, AI-assisted development
 </p>
 
 ---
@@ -55,7 +60,7 @@
 ---
 
 <div align="center">
-  <a href="mailto:henriquecesarth22@gmail.com">
+  <a href="mailto:teix.code@gmail.com">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Gmail" />
   </a>
   <a href="https://www.linkedin.com/in/henrique-teixeira24/">
