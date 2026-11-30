@@ -15,7 +15,7 @@
 | [LouvAIO](https://github.com/henriquecesarth/praise-app) | SaaS/PWA for worship ministry management, with recurring subscriptions (in testing) | React, TypeScript, Node.js, Firebase, Asaas, Playwright |
 | [MeuERP](https://github.com/henriquecesarth/meu-erp) | Inventory management with an audit trail ([live demo](https://meu-erp-production-ec3a.up.railway.app)) | .NET 8, ASP.NET Core MVC, EF Core, Docker |
 | [GeekShopping](https://github.com/henriquecesarth/geekshopping-ms-dotnet6) | E-commerce built as microservices with an API gateway and messaging | .NET 6, RabbitMQ, Ocelot, IdentityServer, MySQL |
-| [TDAH Finance](https://github.com/henriquecesarth/tdah-finance) | Offline-first finance PWA for people with ADHD, with voice input | React, TypeScript, Supabase, Groq |
+| [TDAH Finance](https://github.com/henriquecesarth/tdah-finance-app) | Offline-first finance PWA for people with ADHD, with voice input | React, TypeScript, Supabase, Groq |
 | [Payment Webhook API](https://github.com/henriquecesarth/payment-integration-webhook-api) | Webhook receiver with idempotent upserts and background jobs | Python, FastAPI, SQLAlchemy |
 | [AIO Música](http://aio-musica.vercel.app/) | Website for a music school (real client) | Web |
 
